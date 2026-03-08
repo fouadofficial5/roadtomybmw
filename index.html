@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Support My Dream Bike</title>
+  <meta name="description" content="Support my journey to buy my dream motorcycle: BMW R 1250 GS Adventure." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- CSS File -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Background Decorations -->
+  <div class="bg-blur bg-blur-1"></div>
+  <div class="bg-blur bg-blur-2"></div>
+
+  <!-- Main Wrapper -->
+  <div class="page-wrapper">
+
+    <!-- Header -->
+    <header class="site-header">
+      <div class="logo">DreamRide</div>
+
+      <nav class="nav">
+        <a href="#story">My Story</a>
+        <a href="#support">Support</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-left">
+        <span class="badge">My Dream Journey</span>
+
+        <h1>
+          Help Me Reach My Dream:
+          <span>BMW R 1250 GS Adventure</span>
+        </h1>
+
+        <p class="hero-text">
+          This page is dedicated only to my dream motorcycle goal.
+          Every contribution helps me get one step closer, and I share
+          the journey publicly with transparency and daily progress.
+        </p>
+
+        <div class="hero-stats">
+          <div class="stat-card">
+            <span class="stat-label">Goal</span>
+            <strong class="stat-value">$23,000</strong>
+          </div>
+
+          <div class="stat-card">
+            <span class="stat-label">Collected</span>
+            <strong class="stat-value" id="currentAmount">$0</strong>
+          </div>
+
+          <div class="stat-card">
+            <span class="stat-label">Supporters</span>
+            <strong class="stat-value" id="supportersCount">0</strong>
+          </div>
+        </div>
+
+        <div class="progress-section">
+          <div class="progress-top">
+            <span>Dream Progress</span>
+            <span id="progressPercent">0%</span>
+          </div>
+
+          <div class="progress-bar">
+            <div class="progress-fill" id="progressFill"></div>
+          </div>
+
+          <p class="progress-note">
+            Every dollar goes toward the motorcycle goal shown above.
+          </p>
+        </div>
+
+        <div class="hero-actions">
+          <a href="#support" class="primary-btn">Support Now</a>
+          <a href="#story" class="secondary-btn">Read My Story</a>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="bike-card">
+          <!-- ضع هنا صورة الدراجة الخاصة بك -->
+          <img
+            src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?q=80&w=1200&auto=format&fit=crop"
+            alt="Dream Motorcycle"
+            class="bike-image"
+          />
+
+          <div class="bike-overlay">
+            <h3>BMW R 1250 GS Adventure</h3>
+            <p>My dream bike. My target. My motivation.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust Strip -->
+    <section class="trust-strip">
+      <div class="trust-item">100% Goal Focused</div>
+      <div class="trust-item">Transparent Progress</div>
+      <div class="trust-item">Secure PayPal Support</div>
+      <div class="trust-item">Daily Motivation Journey</div>
+    </section>
+
+    <!-- Story Section -->
+    <section class="story-section" id="story">
+      <div class="section-heading">
+        <span class="mini-title">My Story</span>
+        <h2>Why This Dream Matters To Me</h2>
+        <p>
+          This is not just about buying a motorcycle. It is about discipline,
+          consistency, building something real, and documenting the journey
+          step by step until the dream becomes reality.
+        </p>
+      </div>
+
+      <div class="story-grid">
+        <div class="story-card">
+          <h3>The Dream</h3>
+          <p>
+            My goal is to buy the BMW R 1250 GS Adventure. This bike represents
+            freedom, ambition, travel, and achievement.
+          </p>
+        </div>
+
+        <div class="story-card">
+          <h3>The Journey</h3>
+          <p>
+            I am sharing the full journey publicly, including the progress,
+            motivation, and every small step that gets me closer to the goal.
+          </p>
+        </div>
+
+        <div class="story-card">
+          <h3>The Transparency</h3>
+          <p>
+            The support collected through this page is intended only for this dream goal,
+            and progress updates will be shown clearly over time.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Support Section -->
+    <section class="support-section" id="support">
+      <div class="section-heading center">
+        <span class="mini-title">Support</span>
+        <h2>Choose Your Contribution</h2>
+        <p>
+          Select one of the support amounts below or enter a custom amount.
+        </p>
+      </div>
+
+      <div class="support-layout">
+        <!-- Left Side -->
+        <div class="support-box">
+          <h3>Select Amount</h3>
+          <p class="support-subtitle">
+            Choose a quick amount to support the journey.
+          </p>
+
+          <div class="amount-grid">
+            <button class="amount-btn active" data-amount="5">$5</button>
+            <button class="amount-btn" data-amount="10">$10</button>
+            <button class="amount-btn" data-amount="25">$25</button>
+            <button class="amount-btn" data-amount="100">$100</button>
+            <button class="amount-btn" data-amount="500">$500</button>
+          </div>
+
+          <div class="custom-amount-box">
+            <label for="customAmount">Or enter a custom amount</label>
+            <div class="input-wrap">
+              <span class="currency-symbol">$</span>
+              <input
+                type="number"
+                id="customAmount"
+                min="1"
+                step="1"
+                placeholder="Enter amount"
+              />
+            </div>
+          </div>
+
+          <div class="selected-amount-card">
+            <span>Selected Contribution</span>
+            <strong id="selectedAmount">$5</strong>
+          </div>
+        </div>
+
+        <!-- Right Side -->
+        <div class="paypal-box">
+          <h3>Pay Securely with PayPal</h3>
+          <p class="paypal-text">
+            Click the PayPal button below to send your support securely.
+          </p>
+
+          <!-- =========================================
+               PAYPAL BUTTON CONTAINER
+               هنا بالضبط سنربط زر PayPal لاحقًا عبر JavaScript
+               لا تضع التوكن هنا داخل HTML
+               سنضع Client ID في JavaScript لاحقًا
+               ========================================= -->
+          <div id="paypal-button-container"></div>
+
+          <div class="paypal-note">
+            <p>
+              Your support helps move this dream closer to reality.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Transparency Section -->
+    <section class="transparency-section">
+      <div class="section-heading center">
+        <span class="mini-title">Transparency</span>
+        <h2>How This Page Works</h2>
+      </div>
+
+      <div class="transparency-grid">
+        <div class="info-card">
+          <div class="info-number">01</div>
+          <h3>You choose an amount</h3>
+          <p>
+            Select a fixed amount like $5, $10, $25, $100, or $500,
+            or enter your own custom amount.
+          </p>
+        </div>
+
+        <div class="info-card">
+          <div class="info-number">02</div>
+          <h3>You pay via PayPal</h3>
+          <p>
+            The payment is processed through PayPal for a simple and secure support flow.
+          </p>
+        </div>
+
+        <div class="info-card">
+          <div class="info-number">03</div>
+          <h3>Progress is updated</h3>
+          <p>
+            The collected total and the dream progress can be updated publicly
+            as the journey continues.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Motivation Quote -->
+    <section class="quote-section">
+      <div class="quote-box">
+        <p class="quote-text">
+          “Big dreams are built one step, one day, and one decision at a time.”
+        </p>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq-section" id="faq">
+      <div class="section-heading center">
+        <span class="mini-title">FAQ</span>
+        <h2>Frequently Asked Questions</h2>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>What is this page for?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>
+              This page is dedicated to supporting my dream goal of buying
+              a BMW R 1250 GS Adventure.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Can I choose my own amount?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>
+              Yes. You can either choose one of the preset buttons or enter
+              your own custom amount.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>How do I pay?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>
+              Payments are made through PayPal using the secure button shown
+              in the support section.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Will progress be visible?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>
+              Yes. The goal amount, collected total, and progress percentage
+              can all be displayed on the page.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="footer-left">
+        <h3>DreamRide</h3>
+        <p>
+          A personal journey page created to support a dream motorcycle goal.
+        </p>
+      </div>
+
+      <div class="footer-right">
+        <p>Goal: <strong>$23,000</strong></p>
+        <p>Current: <strong id="footerCurrentAmount">$0</strong></p>
+      </div>
+    </footer>
+  </div>
+
+  <!-- =========================================
+       PAYPAL SDK PLACEHOLDER
+       لا تضع التوكن هنا الآن
+       لاحقًا سنبدل YOUR_PAYPAL_CLIENT_ID
+       بالكود الحقيقي في JavaScript أو في هذا السطر
+       ========================================= -->
+  <script src="https://www.paypal.com/sdk/js?client-id=AXHirV2RGFddEyYzmeDdb_6iixbzS03OycBm3oFNxhbBD-Y2P_zKiRj5ADK0w3RSlx3RYCM3Nf_2qvZ5&currency=USD"></script>
+
+  <!-- JavaScript File -->
+  <script src="script.js"></script>
+</body>
+</html>
