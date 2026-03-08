@@ -1,0 +1,478 @@
+/* ===============================
+   RESET
+================================*/
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Inter',sans-serif;
+    background:#0f172a;
+    color:white;
+    line-height:1.6;
+}
+
+/* ===============================
+   BACKGROUND EFFECT
+================================*/
+.bg-blur{
+    position:fixed;
+    width:500px;
+    height:500px;
+    filter:blur(200px);
+    opacity:.4;
+    z-index:-1;
+}
+
+.bg-blur-1{
+    background:#3b82f6;
+    top:-200px;
+    left:-200px;
+}
+
+.bg-blur-2{
+    background:#22c55e;
+    bottom:-200px;
+    right:-200px;
+}
+
+/* ===============================
+   HEADER
+================================*/
+.site-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:25px 60px;
+}
+
+.logo{
+    font-size:22px;
+    font-weight:800;
+}
+
+.nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+    opacity:.8;
+}
+
+.nav a:hover{
+    opacity:1;
+}
+
+/* ===============================
+   HERO
+================================*/
+.hero{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:60px;
+    padding:80px 60px;
+    align-items:center;
+}
+
+.badge{
+    background:#1e293b;
+    padding:6px 14px;
+    border-radius:30px;
+    font-size:13px;
+    display:inline-block;
+    margin-bottom:20px;
+}
+
+.hero h1{
+    font-size:42px;
+    font-weight:800;
+    margin-bottom:20px;
+}
+
+.hero h1 span{
+    color:#22c55e;
+}
+
+.hero-text{
+    opacity:.8;
+    margin-bottom:30px;
+}
+
+/* ===============================
+   STATS
+================================*/
+.hero-stats{
+    display:flex;
+    gap:15px;
+    margin-bottom:25px;
+}
+
+.stat-card{
+    background:#1e293b;
+    padding:18px;
+    border-radius:12px;
+    flex:1;
+}
+
+.stat-label{
+    font-size:12px;
+    opacity:.6;
+}
+
+.stat-value{
+    display:block;
+    font-size:20px;
+    margin-top:6px;
+}
+
+/* ===============================
+   PROGRESS
+================================*/
+.progress-section{
+    margin-bottom:30px;
+}
+
+.progress-top{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:8px;
+}
+
+.progress-bar{
+    background:#1e293b;
+    height:10px;
+    border-radius:20px;
+    overflow:hidden;
+}
+
+.progress-fill{
+    width:0%;
+    height:100%;
+    background:#22c55e;
+    transition:width .5s;
+}
+
+.progress-note{
+    font-size:13px;
+    opacity:.6;
+    margin-top:6px;
+}
+
+/* ===============================
+   HERO BUTTONS
+================================*/
+.hero-actions{
+    display:flex;
+    gap:15px;
+}
+
+.primary-btn{
+    background:#22c55e;
+    padding:12px 22px;
+    border-radius:10px;
+    text-decoration:none;
+    color:black;
+    font-weight:600;
+}
+
+.secondary-btn{
+    border:1px solid #334155;
+    padding:12px 22px;
+    border-radius:10px;
+    text-decoration:none;
+    color:white;
+}
+
+/* ===============================
+   BIKE CARD
+================================*/
+.bike-card{
+    background:#1e293b;
+    border-radius:16px;
+    overflow:hidden;
+}
+
+.bike-image{
+    width:100%;
+    height:340px;
+    object-fit:cover;
+}
+
+.bike-overlay{
+    padding:20px;
+}
+
+/* ===============================
+   TRUST STRIP
+================================*/
+.trust-strip{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    padding:30px;
+    background:#020617;
+    font-size:14px;
+}
+
+.trust-item{
+    opacity:.8;
+}
+
+/* ===============================
+   SECTION HEADING
+================================*/
+.section-heading{
+    padding:80px 60px 40px;
+}
+
+.section-heading.center{
+    text-align:center;
+}
+
+.section-heading h2{
+    font-size:34px;
+    margin:10px 0;
+}
+
+.mini-title{
+    font-size:13px;
+    opacity:.6;
+}
+
+/* ===============================
+   STORY
+================================*/
+.story-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    padding:0 60px 80px;
+}
+
+.story-card{
+    background:#1e293b;
+    padding:30px;
+    border-radius:16px;
+}
+
+/* ===============================
+   SUPPORT
+================================*/
+.support-layout{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+    padding:0 60px 80px;
+}
+
+.support-box{
+    background:#1e293b;
+    padding:30px;
+    border-radius:16px;
+}
+
+.support-subtitle{
+    font-size:14px;
+    opacity:.7;
+    margin-bottom:20px;
+}
+
+/* ===============================
+   AMOUNT BUTTONS
+================================*/
+.amount-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:10px;
+    margin-bottom:20px;
+}
+
+.amount-btn{
+    background:#020617;
+    border:none;
+    color:white;
+    padding:12px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.amount-btn.active{
+    background:#22c55e;
+    color:black;
+}
+
+/* ===============================
+   CUSTOM AMOUNT
+================================*/
+.input-wrap{
+    display:flex;
+    align-items:center;
+    background:#020617;
+    border-radius:8px;
+    padding:10px;
+}
+
+.input-wrap input{
+    background:none;
+    border:none;
+    color:white;
+    outline:none;
+    width:100%;
+}
+
+/* ===============================
+   SELECTED AMOUNT
+================================*/
+.selected-amount-card{
+    background:#020617;
+    padding:15px;
+    margin-top:20px;
+    border-radius:10px;
+    text-align:center;
+}
+
+.selected-amount-card strong{
+    display:block;
+    font-size:24px;
+    margin-top:6px;
+}
+
+/* ===============================
+   PAYPAL BOX
+================================*/
+.paypal-box{
+    background:#1e293b;
+    padding:30px;
+    border-radius:16px;
+}
+
+.paypal-text{
+    font-size:14px;
+    opacity:.7;
+    margin-bottom:20px;
+}
+
+#paypal-button-container{
+    margin-top:20px;
+}
+
+/* ===============================
+   TRANSPARENCY
+================================*/
+.transparency-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+    padding:0 60px 80px;
+}
+
+.info-card{
+    background:#1e293b;
+    padding:30px;
+    border-radius:16px;
+}
+
+.info-number{
+    font-size:26px;
+    font-weight:700;
+    color:#22c55e;
+    margin-bottom:10px;
+}
+
+/* ===============================
+   QUOTE
+================================*/
+.quote-section{
+    padding:80px 60px;
+}
+
+.quote-box{
+    background:#1e293b;
+    padding:40px;
+    border-radius:16px;
+    text-align:center;
+}
+
+.quote-text{
+    font-size:22px;
+}
+
+/* ===============================
+   FAQ
+================================*/
+.faq-list{
+    padding:0 60px 80px;
+}
+
+.faq-item{
+    background:#1e293b;
+    margin-bottom:12px;
+    border-radius:10px;
+    overflow:hidden;
+}
+
+.faq-question{
+    width:100%;
+    background:none;
+    border:none;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    padding:18px;
+    cursor:pointer;
+}
+
+.faq-answer{
+    display:none;
+    padding:18px;
+    opacity:.8;
+}
+
+/* ===============================
+   FOOTER
+================================*/
+.site-footer{
+    background:#020617;
+    padding:40px 60px;
+    display:flex;
+    justify-content:space-between;
+}
+
+.footer-left p{
+    opacity:.7;
+}
+
+/* ===============================
+   MOBILE
+================================*/
+@media(max-width:900px){
+
+.hero{
+grid-template-columns:1fr;
+}
+
+.support-layout{
+grid-template-columns:1fr;
+}
+
+.hero-stats{
+flex-direction:column;
+}
+
+.site-header{
+padding:20px;
+}
+
+.section-heading{
+padding:60px 20px 30px;
+}
+
+.story-grid,
+.support-layout,
+.transparency-grid,
+.faq-list{
+padding:0 20px 60px;
+}
+
+}
